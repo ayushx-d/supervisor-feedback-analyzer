@@ -1,0 +1,14 @@
+{
+  "name": "supervisor-feedback-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev:backend": "npm --workspace backend run dev",
+    "start:backend": "npm --workspace backend run start"
+  }
+}
